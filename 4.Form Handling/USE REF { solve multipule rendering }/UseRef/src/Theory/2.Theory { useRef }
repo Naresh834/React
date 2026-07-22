@@ -1,0 +1,38 @@
+/*
+ /*
+ 
+ //ref() = Use element ka addess dedega 
+ //UseRef() me multiple adress ko {} bana ke store ka lenge
+ //fir last me submit button ar click karke setFunction() me save kara denge
+ 
+                               //  Working  // 
+ /*
+            let inpRef=useRef({})
+              console.log("before=",inpRef.current)  ==> befire = {}
+ 
+            setTimeout(()=>{
+              console.log("After = ",inpRef.current) ==> After = <h1>Naresh</hl>
+            },3000)
+
+=================>ref function uss element ka address rakhega (renderningke time par ja uss element par se gujrega)
+===>  let nameRef=(e)=>{
+            console.log(e)  // pura ka pura element dedega
+        } 
+===> <input ref={nameRef} type="text" placeholder='Name' />
+*/
+
+
+                 //  Multiple usRef for Address of MUltiple elment  //
+/*
+  let nameRef=useRef(null)
+  let ageRef=useRef(null)
+
+  let Clicked=()=>{
+    console.log(nameRef.current.value)
+    console.log(ageRef.current.value)    }
+*/
+
+*/
+
+
+*/

@@ -1,0 +1,88 @@
+*{
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+html,body,#root,.App{
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  color: rgba(255, 255, 255, 0.493); 
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.nav{
+  height: 6%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 10px;
+}
+.youtubelogo{
+  height: 110%;
+  width: 10%;
+  object-fit: cover;
+}
+.searchbar{
+  height: 80%;
+  width: 40%;
+  background-color: rgb(58, 56, 56);
+}
+.icon{
+  height: 100%;
+  width: 3%;
+  background-color: black;
+  border-radius: 50%;
+}
+
+
+.card{
+  position: relative;
+  width: 250px;
+  height: 40%;
+}
+.img{
+  width: 100%;
+  height: 60%;
+  border-radius: 10px;
+  object-fit: cover;
+  overflow: hidden;
+}
+.duration{
+  position: absolute;
+  top: 50%;
+  right: 2%;
+  background-color: rgba(0, 0, 0, 0.526);
+  color: rgba(255, 255, 255, 0.603);
+  font-weight: 600;
+  font-size: small;
+}
+.logo{
+  width: 100%;
+  height: 20%;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.imglogo{
+  height: 100%;
+  width: 20%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.text{
+  width: 100%;
+  height: 20%;
+  padding-left: 22%;
+}
+.last
+{
+  display: flex;
+  gap: 5px;
+}
+.title,.uploaded,.channel,.views{
+  font-size: smaller;
+}

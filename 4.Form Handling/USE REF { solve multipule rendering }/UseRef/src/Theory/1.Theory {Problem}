@@ -1,0 +1,32 @@
+//handleChange se data to mil gy lekin vo kahi store nahi hai 
+//React me usestate hook use hota hai as a varible(jo ki iski vlaue ko store kar lega)
+
+/*
+  <input onChange={handleChange} name='name' type="text" placeholder='name'  />
+  <input onChange={handleChange} name='age' type="text" placeholder='age'  />
+    let handleChange=(e)=>{
+        console.log(e.target.name)
+          console.log(e.target.value)
+    }
+*/
+
+/*
+//mene jab jab input par kuch bhi likha onChange={handleChange} us iput ko read karke setFunction() ko call kiya
+//jab jab setfun() page ko rerender kiya or reserved value ko formData me save kar diya
+//PROBLEM : Bar Bar Page Re-render hua {REACT GOAL : Rendring kam se kam }
+let handleChange=(e)=>{
+        let {name,value} =e.target
+          setFormData({...formData,[name]:value})
+    }
+*/
+
+/*
+//onSubmit={handleSubmit} ne submit karne par kuch activity perform ki 
+let handleSubmit=(e)=>{
+        e.preventDefault()
+        console.log("Submited")
+        console.log(formData)
+        console.log(formData.name)
+        console.log(formData.age)
+    }
+*/
